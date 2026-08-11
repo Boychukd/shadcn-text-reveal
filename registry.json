@@ -1,0 +1,40 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "shadcn-text-reveal",
+  "homepage": "https://github.com/Boychukd/shadcn-text-reveal",
+  "items": [
+    {
+      "name": "text-reveal",
+      "type": "registry:ui",
+      "title": "Text Reveal",
+      "description": "A line-aware text reveal animation component for shadcn projects, powered by Motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "components/ui/text-reveal.tsx",
+          "type": "registry:ui",
+          "target": "@ui/text-reveal.tsx"
+        }
+      ]
+    },
+    {
+      "name": "text-reveal-demo",
+      "type": "registry:block",
+      "title": "Text Reveal Demo",
+      "description": "A simple hero-style demo that shows Text Reveal on a headline and paragraph.",
+      "registryDependencies": [
+        "Boychukd/shadcn-text-reveal/text-reveal"
+      ],
+      "files": [
+        {
+          "path": "examples/text-reveal-demo.tsx",
+          "type": "registry:component",
+          "target": "@components/text-reveal-demo.tsx"
+        }
+      ]
+    }
+  ]
+}
+

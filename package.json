@@ -1,0 +1,27 @@
+{
+  "name": "shadcn-text-reveal",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A shadcn-compatible line-aware text reveal component powered by Motion.",
+  "scripts": {
+    "test": "node scripts/validate-registry.mjs"
+  },
+  "dependencies": {
+    "motion": "^12.43.0",
+    "react": "^19.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0"
+  },
+  "keywords": [
+    "shadcn",
+    "registry",
+    "react",
+    "motion",
+    "text-animation",
+    "text-reveal"
+  ],
+  "license": "MIT"
+}
+
